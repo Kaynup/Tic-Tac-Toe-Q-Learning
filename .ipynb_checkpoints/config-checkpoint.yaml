@@ -1,0 +1,8 @@
+seed: 42
+episodes: 50000
+learning_rate: 0.2
+gamma: 0.95
+epsilon_start: 1.0
+epsilon_min: 0.02
+epsilon_decay: 0.99998
+eval_interval: 5000
